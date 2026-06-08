@@ -1,0 +1,53 @@
+{
+  "id": "openai",
+  "name": "OpenAI",
+  "description": "OpenAI's API platform: chat & the unified Responses API (GPT-5, GPT-4.1, GPT-4o, o-series reasoning models), text embeddings, image generation (gpt-image-1), audio (TTS, transcription/Whisper), moderation, files, fine-tuning, batch, and vector stores.",
+  "website": "https://openai.com",
+  "docsUrl": "https://platform.openai.com/docs/api-reference",
+  "categories": [
+    "AI Model Providers",
+    "Embeddings",
+    "Image Generation",
+    "Audio and Speech"
+  ],
+  "tags": [
+    "llm",
+    "gpt",
+    "chat",
+    "responses",
+    "embeddings",
+    "images",
+    "audio",
+    "moderation",
+    "agents"
+  ],
+  "auth": "Bearer token (Authorization header). Optional OpenAI-Organization / OpenAI-Project headers.",
+  "pricing": "Usage-based, billed per token / per request by model",
+  "docs": {
+    "api": true,
+    "mcp": true,
+    "skill": true
+  },
+  "mcpTools": [
+    "openai_chat",
+    "openai_responses",
+    "openai_embeddings",
+    "openai_image_generate",
+    "openai_moderations",
+    "openai_models",
+    "openai_request"
+  ],
+  "envVars": [
+    "OPENAI_API_KEY"
+  ],
+  "featured_files": [
+    "api-docs/README.md",
+    "api-docs/02-api-reference/01-chat-completions.md",
+    "api-docs/02-api-reference/03-embeddings.md",
+    "mcp/README.md",
+    "mcp/docs/03-tools-reference.md",
+    "skill/SKILL.md"
+  ],
+  "fetch_base_url": "https://www.agentilab.ai/fetch/openai",
+  "logo": "/logos/providers/openai.png"
+}
